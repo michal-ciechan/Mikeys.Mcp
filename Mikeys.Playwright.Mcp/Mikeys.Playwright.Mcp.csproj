@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <!-- .NET Tool Configuration -->
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>mikeys.playwright.mcp</ToolCommandName>
+    <PackageOutputPath>./nupkg</PackageOutputPath>
+
+    <!-- Package Metadata -->
+    <PackageId>Mikeys.Playwright.Mcp</PackageId>
+    <PackageVersion>1.0.4</PackageVersion>
+    <Title>Mikey's Playwright MCP Server</Title>
+    <Authors>Mikey</Authors>
+    <Description>A Model Context Protocol (MCP) server that provides Playwright browser automation capabilities through stdio communication.</Description>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>mcp;playwright;browser;automation;ai;claude</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/yourusername/playwright-mcp-wrapper</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/yourusername/playwright-mcp-wrapper</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReleaseNotes>Initial release with core browser automation tools.</PackageReleaseNotes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.9" />
+    <PackageReference Include="Microsoft.Playwright" Version="1.55.0" />
+    <PackageReference Include="ModelContextProtocol" Version="0.3.0-preview.4" />
+    <PackageReference Include="ZLogger" Version="2.5.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
